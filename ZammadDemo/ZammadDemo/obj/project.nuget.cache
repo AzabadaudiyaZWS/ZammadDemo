@@ -1,0 +1,11 @@
+{
+  "version": 2,
+  "dgSpecHash": "S7YH7ORRFhU=",
+  "success": true,
+  "projectFilePath": "C:\\Users\\zobiw\\Desktop\\ZammadDemo\\ZammadDemo\\ZammadDemo\\ZammadDemo.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\zobiw\\.nuget\\packages\\newtonsoft.json\\11.0.2\\newtonsoft.json.11.0.2.nupkg.sha512",
+    "C:\\Users\\zobiw\\.nuget\\packages\\zammad.client\\1.2.33\\zammad.client.1.2.33.nupkg.sha512"
+  ],
+  "logs": []
+}

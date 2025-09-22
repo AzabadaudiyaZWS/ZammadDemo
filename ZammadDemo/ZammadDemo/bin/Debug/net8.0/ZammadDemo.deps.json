@@ -1,0 +1,59 @@
+{
+  "runtimeTarget": {
+    "name": ".NETCoreApp,Version=v8.0",
+    "signature": ""
+  },
+  "compilationOptions": {},
+  "targets": {
+    ".NETCoreApp,Version=v8.0": {
+      "ZammadDemo/1.0.0": {
+        "dependencies": {
+          "Zammad.Client": "1.2.33"
+        },
+        "runtime": {
+          "ZammadDemo.dll": {}
+        }
+      },
+      "Newtonsoft.Json/11.0.2": {
+        "runtime": {
+          "lib/netstandard2.0/Newtonsoft.Json.dll": {
+            "assemblyVersion": "11.0.0.0",
+            "fileVersion": "11.0.2.21924"
+          }
+        }
+      },
+      "Zammad.Client/1.2.33": {
+        "dependencies": {
+          "Newtonsoft.Json": "11.0.2"
+        },
+        "runtime": {
+          "lib/netstandard2.0/Zammad.Client.dll": {
+            "assemblyVersion": "1.2.33.0",
+            "fileVersion": "1.2.33.0"
+          }
+        }
+      }
+    }
+  },
+  "libraries": {
+    "ZammadDemo/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    },
+    "Newtonsoft.Json/11.0.2": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-IvJe1pj7JHEsP8B8J8DwlMEx8UInrs/x+9oVY+oCD13jpLu4JbJU2WCIsMRn5C4yW9+DgkaO8uiVE5VHKjpmdQ==",
+      "path": "newtonsoft.json/11.0.2",
+      "hashPath": "newtonsoft.json.11.0.2.nupkg.sha512"
+    },
+    "Zammad.Client/1.2.33": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-CUih+qqJN5W02Ql0xRv2JvgOD36JLop7qNspgsYcRD0VwqcoJYRzMVTikNijD7KDG7Iy2VANEbqBvP8lzOIpMg==",
+      "path": "zammad.client/1.2.33",
+      "hashPath": "zammad.client.1.2.33.nupkg.sha512"
+    }
+  }
+}
